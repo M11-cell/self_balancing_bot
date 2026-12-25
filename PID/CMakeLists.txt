@@ -13,6 +13,9 @@ target_include_directories(PID PRIVATE
   ${CMAKE_CURRENT_SOURCE_DIR}/include
 )
 
+add_library(pid STATIC src/PID.cpp)
+target_include_directories(pid PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
+
 install(TARGETS PID
   DESTINATION lib/${PROJECT_NAME}
 )
